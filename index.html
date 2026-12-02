@@ -1,6 +1,73 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
     <meta charset="UTF-8">
-    <title>Мой игра</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TERRITORY WAR</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
+<body>
+
+    <div id="game">
+
+        <!-- Верхняя панель -->
+        <header class="top-bar">
+            <div class="logo">
+                TERRITORY WAR
+            </div>
+
+            <div class="game-info">
+                <span>АСТЕРИОН</span>
+                <span id="game-time">Год 1</span>
+            </div>
+        </header>
+
+        <!-- Основная область -->
+        <main class="game-container">
+
+            <!-- Карта -->
+            <section class="map-section">
+
+                <div class="map-title">
+                    <h2>КОНТИНЕНТ АСТЕРИОН</h2>
+                    <p>Неизведанные земли</p>
+                </div>
+
+                <div id="map">
+                    <div class="map-placeholder">
+                        Карта Астериона появится здесь
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- Панель информации -->
+            <aside class="province-panel">
+
+                <h2>Провинция</h2>
+
+                <div id="province-info">
+                    <p>Выбери территорию на карте.</p>
+                </div>
+
+            </aside>
+
+        </main>
+
+        <!-- Нижняя панель -->
+        <footer class="bottom-bar">
+            <span>Экономика</span>
+            <span>Дипломатия</span>
+            <span>Государство</span>
+        </footer>
+
+    </div>
+
+    <script src="game.js"></script>
+
+</body>
+</html>
